@@ -1,4 +1,4 @@
-FROM gcc:16@sha256:43978d7710a803d1c3d32f4117c1528ec7285a4ce2c0a51e982ec1a6e3d87d95 AS compilation
+FROM gcc:16@sha256:b560ecf8f694944afa8137ba7462a73f75bb799880535fcd7e0dfc890ba8b27a AS compilation
 
 WORKDIR /app
 COPY rpg-source/ .
