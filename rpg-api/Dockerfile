@@ -1,4 +1,4 @@
-FROM dhi.io/python:3.14.8-debian13-dev@sha256:c73dad82bf13f79fc2677318eb95c4a76c5920635d1177a2618da621c8953fbd AS construction
+FROM dhi.io/python:3.15.3-debian13-dev@sha256:40b5194d765b7b66a1cd67ba4e5cae5809fe93f79a0f20a7af30a0d3e6bf377c AS construction
 
 WORKDIR /app
 COPY rpg-api/requirements.txt .
@@ -12,7 +12,7 @@ COPY rpg-api/templates/ templates/
 COPY rpg-api/static/ static/
 COPY rpg-source/monsters.csv .
 
-FROM dhi.io/python:3.14.8-debian13@sha256:b2dee88be07689a608f86c392dd863f20399f8ffcbe99eff6bdb4f04485d9298
+FROM dhi.io/python:3.15.3-debian13@sha256:a16afd4de484fae29fbe9aa4f36631fcde437375cc893d29d9d6276a011634fe
 
 USER 0:0
 RUN ["python3", "-m", "pip", "uninstall", "-y", "pip"]
